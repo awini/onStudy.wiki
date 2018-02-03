@@ -1,5 +1,5 @@
 
-Put this codec to **nginx.conf**:
+Put this code to **nginx.conf**:
 
     rtmp {
         server {
