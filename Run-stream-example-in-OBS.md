@@ -1,6 +1,6 @@
 **obs -> settings -> Broadcast:**
 
-**url:** rtmp://tornado_server_IP/myapp
+**url:** rtmp://_tornado_server_IP_/myapp
 
 **key:** _course_stream_key_?username=_your_username_&password=_your_password_
 
