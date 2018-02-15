@@ -2,7 +2,7 @@
 
 **url:** rtmp://_tornado_server_IP_/myapp
 
-**key:** _course_stream_key_?username=_your_username_&password=_your_password_
+**key:** _course_stream_key_?pphrs=_lesson_pw_phrase
 
 **Example key:**
-1c9d4c1f-70fa-4382-96be-9f8195642737?username=admin&password=admin
+111a51e4-0f5f-44b7-ae78-079aa9147459?pphrs=9aef6bf51377
