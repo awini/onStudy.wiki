@@ -12,6 +12,7 @@ Put this code to **nginx.conf**:
                 
                 notify_update_timeout 10s;
                 on_update http://tornado_server_IP:8888/stream/update;
+                on_done http://192.168.100.102:8888/stream/done;
             }
         }
     }
